@@ -1,0 +1,20 @@
+# Файлы, которые НЕ нужно загружать на GitHub
+
+# Логи
+*.log
+
+# Базы данных
+*.db
+*.sqlite
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+
+# Laravel
+.env
+vendor/
+storage/*.key   
